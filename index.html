@@ -1,0 +1,104 @@
+<html>
+  <head>
+    <title>digital clock</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <style> 
+    body {
+
+    font-family: sans-serif;
+    color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+
+    background-image: url("./img/2.jpg");
+    background-size: cover; 
+    background-position: center center; 
+
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: saturation;
+  }
+
+.maindiv {
+    background-color: #333;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.3);
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+  }
+
+  .subdiv {
+    display: inline-block;
+    margin: 20px;
+  }
+
+  .subdiv h3 {
+    font-size: 4rem;
+    margin: 0;
+    background-color: #444;
+    width: 120px;
+    border-radius: 5px;
+    padding: 10px;
+  }
+
+  .subdiv h4 {
+    font-size: 1.2rem;
+    margin-top: 10px;
+  }
+
+  </style> 
+  </head>
+  
+
+
+  <body id="body1">
+    <div class="maindiv">
+      <h1>Digital Clock</h1>
+        <div class="subdiv">
+          <h3 id="h">00</h3>
+          <h4>Hours</h4>
+        </div>
+
+        <div class="subdiv">
+          <h3 id="m">00</h3>
+          <h4>Minutes</h4>
+        </div>
+
+        <div class="subdiv">
+          <h3 id="s">00</h3>
+          <h4>Seconds</h4>
+        </div>
+    </div>
+  <!-- <script src="script.js"></script>  -->
+  <script>
+      const Hour = document.getElementById("h");
+      const Minute = document.getElementById("m");
+      const Second = document.getElementById("s");
+
+  function Dclock() {
+  let H = new Date().getHours();
+  let M = new Date().getMinutes();
+  let S = new Date().getSeconds();
+
+  a = H < 10 ? "0" + H : H; b=M < 10 ? "0" + M : M; c=S < 10 ? "0" + S :
+
+   Hour.textContent = H;
+  Minute.textContent = M;
+ Second.textContent = S;
+}
+setInterval(Dclock)
+Dclock();
+</script> 
+  </body>
+</html> 
+
+<!-- condition ? iftrue : idflase
+10>6? "yes":"no" --> 
+
